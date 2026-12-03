@@ -32,6 +32,7 @@ As aulas usam o Hermes, mas não consegui utilizá-lo. Executei o projeto com o 
 3. Abra um chat novo do Copilot.
 4. Pergunte: `Quem é você e quais skills existem neste projeto?`
 5. Peça: `Revise a segurança de lab/app.py antes de ir para produção.`
+6. Dar o veredito: bloqueada, aprovada com ressalvas ou aprovada
 
 ## Testes
 
